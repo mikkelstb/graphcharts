@@ -1,86 +1,110 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="800.000" height="600.000" viewBox="0 0 800.000 600.000">
-  <rect x="0" y="0" width="800.000" height="600.000" fill="#f8fafc"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="800.000" height="700.000" viewBox="0 0 800.000 700.000">
+  <rect x="0" y="0" width="800.000" height="700.000" fill="#f8fafc"/>
   <text x="400.000" y="14.000" fill="#111827" font-family="sans-serif" font-size="16.000" font-weight="bold" text-anchor="middle">Articles</text>
-  <line x1="64.000" y1="536.000" x2="736.000" y2="536.000" stroke="#d1d5db"/>
-  <text x="58.000" y="536.000" fill="#111827" font-family="sans-serif" font-size="14.000" text-anchor="end" dominant-baseline="middle">0</text>
-  <line x1="64.000" y1="444.400" x2="736.000" y2="444.400" stroke="#d1d5db"/>
-  <text x="58.000" y="444.400" fill="#111827" font-family="sans-serif" font-size="14.000" text-anchor="end" dominant-baseline="middle">39.6</text>
-  <line x1="64.000" y1="352.800" x2="736.000" y2="352.800" stroke="#d1d5db"/>
-  <text x="58.000" y="352.800" fill="#111827" font-family="sans-serif" font-size="14.000" text-anchor="end" dominant-baseline="middle">79.2</text>
-  <line x1="64.000" y1="261.200" x2="736.000" y2="261.200" stroke="#d1d5db"/>
-  <text x="58.000" y="261.200" fill="#111827" font-family="sans-serif" font-size="14.000" text-anchor="end" dominant-baseline="middle">118.8</text>
-  <line x1="64.000" y1="169.600" x2="736.000" y2="169.600" stroke="#d1d5db"/>
-  <text x="58.000" y="169.600" fill="#111827" font-family="sans-serif" font-size="14.000" text-anchor="end" dominant-baseline="middle">158.4</text>
-  <line x1="64.000" y1="78.000" x2="736.000" y2="78.000" stroke="#d1d5db"/>
-  <text x="58.000" y="78.000" fill="#111827" font-family="sans-serif" font-size="14.000" text-anchor="end" dominant-baseline="middle">198</text>
-  <line x1="64.000" y1="536.000" x2="736.000" y2="536.000" stroke="#111827"/>
-  <rect x="70.000" y="175.152" width="9.677" height="360.848" fill="#2563eb"/>
-  <text x="74.839" y="169.152" fill="#111827" font-family="sans-serif" font-size="14.000" text-anchor="middle">156</text>
-  <text x="74.839" y="556.000" fill="#111827" font-family="sans-serif" font-size="14.000" text-anchor="middle">2026-11-14</text>
-  <rect x="91.677" y="263.051" width="9.677" height="272.949" fill="#2563eb"/>
-  <text x="96.516" y="257.051" fill="#111827" font-family="sans-serif" font-size="14.000" text-anchor="middle">118</text>
-  <rect x="113.355" y="323.192" width="9.677" height="212.808" fill="#2563eb"/>
-  <text x="118.194" y="317.192" fill="#111827" font-family="sans-serif" font-size="14.000" text-anchor="middle">92</text>
-  <rect x="135.032" y="399.525" width="9.677" height="136.475" fill="#2563eb"/>
-  <text x="139.871" y="393.525" fill="#111827" font-family="sans-serif" font-size="14.000" text-anchor="middle">59</text>
-  <rect x="156.710" y="147.394" width="9.677" height="388.606" fill="#2563eb"/>
-  <text x="161.548" y="141.394" fill="#111827" font-family="sans-serif" font-size="14.000" text-anchor="middle">168</text>
-  <rect x="178.387" y="221.414" width="9.677" height="314.586" fill="#2563eb"/>
-  <text x="183.226" y="215.414" fill="#111827" font-family="sans-serif" font-size="14.000" text-anchor="middle">136</text>
-  <text x="183.226" y="556.000" fill="#111827" font-family="sans-serif" font-size="14.000" text-anchor="middle">2026-11-19</text>
-  <rect x="200.065" y="115.010" width="9.677" height="420.990" fill="#2563eb"/>
-  <text x="204.903" y="109.010" fill="#111827" font-family="sans-serif" font-size="14.000" text-anchor="middle">182</text>
-  <rect x="221.742" y="249.172" width="9.677" height="286.828" fill="#2563eb"/>
-  <text x="226.581" y="243.172" fill="#111827" font-family="sans-serif" font-size="14.000" text-anchor="middle">124</text>
-  <rect x="243.419" y="383.333" width="9.677" height="152.667" fill="#2563eb"/>
-  <text x="248.258" y="377.333" fill="#111827" font-family="sans-serif" font-size="14.000" text-anchor="middle">66</text>
-  <rect x="265.097" y="450.414" width="9.677" height="85.586" fill="#2563eb"/>
-  <text x="269.935" y="444.414" fill="#111827" font-family="sans-serif" font-size="14.000" text-anchor="middle">37</text>
-  <rect x="286.774" y="154.333" width="9.677" height="381.667" fill="#2563eb"/>
-  <text x="291.613" y="148.333" fill="#111827" font-family="sans-serif" font-size="14.000" text-anchor="middle">165</text>
-  <text x="291.613" y="556.000" fill="#111827" font-family="sans-serif" font-size="14.000" text-anchor="middle">2026-11-24</text>
-  <rect x="308.452" y="422.657" width="9.677" height="113.343" fill="#2563eb"/>
-  <text x="313.290" y="416.657" fill="#111827" font-family="sans-serif" font-size="14.000" text-anchor="middle">49</text>
-  <rect x="330.129" y="496.677" width="9.677" height="39.323" fill="#2563eb"/>
-  <text x="334.968" y="490.677" fill="#111827" font-family="sans-serif" font-size="14.000" text-anchor="middle">17</text>
-  <rect x="351.806" y="168.212" width="9.677" height="367.788" fill="#2563eb"/>
-  <text x="356.645" y="162.212" fill="#111827" font-family="sans-serif" font-size="14.000" text-anchor="middle">159</text>
-  <rect x="373.484" y="376.394" width="9.677" height="159.606" fill="#2563eb"/>
-  <text x="378.323" y="370.394" fill="#111827" font-family="sans-serif" font-size="14.000" text-anchor="middle">69</text>
-  <rect x="395.161" y="459.667" width="9.677" height="76.333" fill="#2563eb"/>
-  <text x="400.000" y="453.667" fill="#111827" font-family="sans-serif" font-size="14.000" text-anchor="middle">33</text>
-  <text x="400.000" y="556.000" fill="#111827" font-family="sans-serif" font-size="14.000" text-anchor="middle">2026-11-29</text>
-  <rect x="416.839" y="387.960" width="9.677" height="148.040" fill="#2563eb"/>
-  <text x="421.677" y="381.960" fill="#111827" font-family="sans-serif" font-size="14.000" text-anchor="middle">64</text>
-  <rect x="438.516" y="78.000" width="9.677" height="458.000" fill="#2563eb"/>
-  <text x="443.355" y="72.000" fill="#111827" font-family="sans-serif" font-size="14.000" text-anchor="middle">198</text>
-  <rect x="460.194" y="330.131" width="9.677" height="205.869" fill="#2563eb"/>
-  <text x="465.032" y="324.131" fill="#111827" font-family="sans-serif" font-size="14.000" text-anchor="middle">89</text>
-  <rect x="481.871" y="415.717" width="9.677" height="120.283" fill="#2563eb"/>
-  <text x="486.710" y="409.717" fill="#111827" font-family="sans-serif" font-size="14.000" text-anchor="middle">52</text>
-  <rect x="503.548" y="128.889" width="9.677" height="407.111" fill="#2563eb"/>
-  <text x="508.387" y="122.889" fill="#111827" font-family="sans-serif" font-size="14.000" text-anchor="middle">176</text>
-  <text x="508.387" y="556.000" fill="#111827" font-family="sans-serif" font-size="14.000" text-anchor="middle">2026-12-04</text>
-  <rect x="525.226" y="165.899" width="9.677" height="370.101" fill="#2563eb"/>
-  <text x="530.065" y="159.899" fill="#111827" font-family="sans-serif" font-size="14.000" text-anchor="middle">160</text>
-  <rect x="546.903" y="140.455" width="9.677" height="395.545" fill="#2563eb"/>
-  <text x="551.742" y="134.455" fill="#111827" font-family="sans-serif" font-size="14.000" text-anchor="middle">171</text>
-  <rect x="568.581" y="149.707" width="9.677" height="386.293" fill="#2563eb"/>
-  <text x="573.419" y="143.707" fill="#111827" font-family="sans-serif" font-size="14.000" text-anchor="middle">167</text>
-  <rect x="590.258" y="505.929" width="9.677" height="30.071" fill="#2563eb"/>
-  <text x="595.097" y="499.929" fill="#111827" font-family="sans-serif" font-size="14.000" text-anchor="middle">13</text>
-  <rect x="611.935" y="281.556" width="9.677" height="254.444" fill="#2563eb"/>
-  <text x="616.774" y="275.556" fill="#111827" font-family="sans-serif" font-size="14.000" text-anchor="middle">110</text>
-  <text x="616.774" y="556.000" fill="#111827" font-family="sans-serif" font-size="14.000" text-anchor="middle">2026-12-09</text>
-  <rect x="633.613" y="290.808" width="9.677" height="245.192" fill="#2563eb"/>
-  <text x="638.452" y="284.808" fill="#111827" font-family="sans-serif" font-size="14.000" text-anchor="middle">106</text>
-  <rect x="655.290" y="508.242" width="9.677" height="27.758" fill="#2563eb"/>
-  <text x="660.129" y="502.242" fill="#111827" font-family="sans-serif" font-size="14.000" text-anchor="middle">12</text>
-  <rect x="676.968" y="369.455" width="9.677" height="166.545" fill="#2563eb"/>
-  <text x="681.806" y="363.455" fill="#111827" font-family="sans-serif" font-size="14.000" text-anchor="middle">72</text>
-  <rect x="698.645" y="341.697" width="9.677" height="194.303" fill="#2563eb"/>
-  <text x="703.484" y="335.697" fill="#111827" font-family="sans-serif" font-size="14.000" text-anchor="middle">84</text>
-  <rect x="720.323" y="468.919" width="9.677" height="67.081" fill="#2563eb"/>
-  <text x="725.161" y="462.919" fill="#111827" font-family="sans-serif" font-size="14.000" text-anchor="middle">29</text>
-  <text x="725.161" y="556.000" fill="#111827" font-family="sans-serif" font-size="14.000" text-anchor="middle">2026-12-14</text>
+  <line x1="64.000" y1="562.603" x2="676.603" y2="562.603" stroke="#d1d5db"/>
+  <text x="58.000" y="562.603" fill="#111827" font-family="sans-serif" font-size="14.000" text-anchor="end" dominant-baseline="middle">0</text>
+  <line x1="64.000" y1="465.682" x2="676.603" y2="465.682" stroke="#d1d5db"/>
+  <text x="58.000" y="465.682" fill="#111827" font-family="sans-serif" font-size="14.000" text-anchor="end" dominant-baseline="middle">40</text>
+  <line x1="64.000" y1="368.762" x2="676.603" y2="368.762" stroke="#d1d5db"/>
+  <text x="58.000" y="368.762" fill="#111827" font-family="sans-serif" font-size="14.000" text-anchor="end" dominant-baseline="middle">80</text>
+  <line x1="64.000" y1="271.841" x2="676.603" y2="271.841" stroke="#d1d5db"/>
+  <text x="58.000" y="271.841" fill="#111827" font-family="sans-serif" font-size="14.000" text-anchor="end" dominant-baseline="middle">120</text>
+  <line x1="64.000" y1="174.921" x2="676.603" y2="174.921" stroke="#d1d5db"/>
+  <text x="58.000" y="174.921" fill="#111827" font-family="sans-serif" font-size="14.000" text-anchor="end" dominant-baseline="middle">160</text>
+  <line x1="64.000" y1="78.000" x2="676.603" y2="78.000" stroke="#d1d5db"/>
+  <text x="58.000" y="78.000" fill="#111827" font-family="sans-serif" font-size="14.000" text-anchor="end" dominant-baseline="middle">200</text>
+  <line x1="64.000" y1="562.603" x2="676.603" y2="562.603" stroke="#111827"/>
+  <rect x="70.000" y="233.073" width="7.761" height="329.530" fill="#2563eb"/>
+  <text x="73.881" y="227.073" fill="#111827" font-family="sans-serif" font-size="14.000" text-anchor="middle">136</text>
+  <text x="73.881" y="582.603" fill="#111827" font-family="sans-serif" font-size="14.000" text-anchor="start" transform="rotate(45.000 73.881 582.603)">2026-11-14</text>
+  <rect x="89.761" y="455.990" width="7.761" height="106.613" fill="#2563eb"/>
+  <text x="93.642" y="449.990" fill="#111827" font-family="sans-serif" font-size="14.000" text-anchor="middle">44</text>
+  <text x="93.642" y="582.603" fill="#111827" font-family="sans-serif" font-size="14.000" text-anchor="start" transform="rotate(45.000 93.642 582.603)">2026-11-15</text>
+  <rect x="109.523" y="90.115" width="7.761" height="472.488" fill="#2563eb"/>
+  <text x="113.403" y="84.115" fill="#111827" font-family="sans-serif" font-size="14.000" text-anchor="middle">195</text>
+  <text x="113.403" y="582.603" fill="#111827" font-family="sans-serif" font-size="14.000" text-anchor="start" transform="rotate(45.000 113.403 582.603)">2026-11-16</text>
+  <rect x="129.284" y="511.720" width="7.761" height="50.883" fill="#2563eb"/>
+  <text x="133.165" y="505.720" fill="#111827" font-family="sans-serif" font-size="14.000" text-anchor="middle">21</text>
+  <text x="133.165" y="582.603" fill="#111827" font-family="sans-serif" font-size="14.000" text-anchor="start" transform="rotate(45.000 133.165 582.603)">2026-11-17</text>
+  <rect x="149.046" y="281.533" width="7.761" height="281.070" fill="#2563eb"/>
+  <text x="152.926" y="275.533" fill="#111827" font-family="sans-serif" font-size="14.000" text-anchor="middle">116</text>
+  <text x="152.926" y="582.603" fill="#111827" font-family="sans-serif" font-size="14.000" text-anchor="start" transform="rotate(45.000 152.926 582.603)">2026-11-18</text>
+  <rect x="168.807" y="468.105" width="7.761" height="94.498" fill="#2563eb"/>
+  <text x="172.688" y="462.105" fill="#111827" font-family="sans-serif" font-size="14.000" text-anchor="middle">39</text>
+  <text x="172.688" y="582.603" fill="#111827" font-family="sans-serif" font-size="14.000" text-anchor="start" transform="rotate(45.000 172.688 582.603)">2026-11-19</text>
+  <rect x="188.568" y="359.070" width="7.761" height="203.533" fill="#2563eb"/>
+  <text x="192.449" y="353.070" fill="#111827" font-family="sans-serif" font-size="14.000" text-anchor="middle">84</text>
+  <text x="192.449" y="582.603" fill="#111827" font-family="sans-serif" font-size="14.000" text-anchor="start" transform="rotate(45.000 192.449 582.603)">2026-11-20</text>
+  <rect x="208.330" y="455.990" width="7.761" height="106.613" fill="#2563eb"/>
+  <text x="212.210" y="449.990" fill="#111827" font-family="sans-serif" font-size="14.000" text-anchor="middle">44</text>
+  <text x="212.210" y="582.603" fill="#111827" font-family="sans-serif" font-size="14.000" text-anchor="start" transform="rotate(45.000 212.210 582.603)">2026-11-21</text>
+  <rect x="228.091" y="315.455" width="7.761" height="247.148" fill="#2563eb"/>
+  <text x="231.972" y="309.455" fill="#111827" font-family="sans-serif" font-size="14.000" text-anchor="middle">102</text>
+  <text x="231.972" y="582.603" fill="#111827" font-family="sans-serif" font-size="14.000" text-anchor="start" transform="rotate(45.000 231.972 582.603)">2026-11-22</text>
+  <rect x="247.852" y="354.224" width="7.761" height="208.379" fill="#2563eb"/>
+  <text x="251.733" y="348.224" fill="#111827" font-family="sans-serif" font-size="14.000" text-anchor="middle">86</text>
+  <text x="251.733" y="582.603" fill="#111827" font-family="sans-serif" font-size="14.000" text-anchor="start" transform="rotate(45.000 251.733 582.603)">2026-11-23</text>
+  <rect x="267.614" y="271.841" width="7.761" height="290.762" fill="#2563eb"/>
+  <text x="271.495" y="265.841" fill="#111827" font-family="sans-serif" font-size="14.000" text-anchor="middle">120</text>
+  <text x="271.495" y="582.603" fill="#111827" font-family="sans-serif" font-size="14.000" text-anchor="start" transform="rotate(45.000 271.495 582.603)">2026-11-24</text>
+  <rect x="287.375" y="482.644" width="7.761" height="79.960" fill="#2563eb"/>
+  <text x="291.256" y="476.644" fill="#111827" font-family="sans-serif" font-size="14.000" text-anchor="middle">33</text>
+  <text x="291.256" y="582.603" fill="#111827" font-family="sans-serif" font-size="14.000" text-anchor="start" transform="rotate(45.000 291.256 582.603)">2026-11-25</text>
+  <rect x="307.137" y="545.642" width="7.761" height="16.961" fill="#2563eb"/>
+  <text x="311.017" y="539.642" fill="#111827" font-family="sans-serif" font-size="14.000" text-anchor="middle">7</text>
+  <text x="311.017" y="582.603" fill="#111827" font-family="sans-serif" font-size="14.000" text-anchor="start" transform="rotate(45.000 311.017 582.603)">2026-11-26</text>
+  <rect x="326.898" y="470.528" width="7.761" height="92.075" fill="#2563eb"/>
+  <text x="330.779" y="464.528" fill="#111827" font-family="sans-serif" font-size="14.000" text-anchor="middle">38</text>
+  <text x="330.779" y="582.603" fill="#111827" font-family="sans-serif" font-size="14.000" text-anchor="start" transform="rotate(45.000 330.779 582.603)">2026-11-27</text>
+  <rect x="346.659" y="455.990" width="7.761" height="106.613" fill="#2563eb"/>
+  <text x="350.540" y="449.990" fill="#111827" font-family="sans-serif" font-size="14.000" text-anchor="middle">44</text>
+  <text x="350.540" y="582.603" fill="#111827" font-family="sans-serif" font-size="14.000" text-anchor="start" transform="rotate(45.000 350.540 582.603)">2026-11-28</text>
+  <rect x="366.421" y="300.917" width="7.761" height="261.686" fill="#2563eb"/>
+  <text x="370.302" y="294.917" fill="#111827" font-family="sans-serif" font-size="14.000" text-anchor="middle">108</text>
+  <text x="370.302" y="582.603" fill="#111827" font-family="sans-serif" font-size="14.000" text-anchor="start" transform="rotate(45.000 370.302 582.603)">2026-11-29</text>
+  <rect x="386.182" y="235.496" width="7.761" height="327.107" fill="#2563eb"/>
+  <text x="390.063" y="229.496" fill="#111827" font-family="sans-serif" font-size="14.000" text-anchor="middle">135</text>
+  <text x="390.063" y="582.603" fill="#111827" font-family="sans-serif" font-size="14.000" text-anchor="start" transform="rotate(45.000 390.063 582.603)">2026-11-30</text>
+  <rect x="405.944" y="247.611" width="7.761" height="314.992" fill="#2563eb"/>
+  <text x="409.824" y="241.611" fill="#111827" font-family="sans-serif" font-size="14.000" text-anchor="middle">130</text>
+  <text x="409.824" y="582.603" fill="#111827" font-family="sans-serif" font-size="14.000" text-anchor="start" transform="rotate(45.000 409.824 582.603)">2026-12-01</text>
+  <rect x="425.705" y="392.992" width="7.761" height="169.611" fill="#2563eb"/>
+  <text x="429.586" y="386.992" fill="#111827" font-family="sans-serif" font-size="14.000" text-anchor="middle">70</text>
+  <text x="429.586" y="582.603" fill="#111827" font-family="sans-serif" font-size="14.000" text-anchor="start" transform="rotate(45.000 429.586 582.603)">2026-12-02</text>
+  <rect x="445.466" y="126.460" width="7.761" height="436.143" fill="#2563eb"/>
+  <text x="449.347" y="120.460" fill="#111827" font-family="sans-serif" font-size="14.000" text-anchor="middle">180</text>
+  <text x="449.347" y="582.603" fill="#111827" font-family="sans-serif" font-size="14.000" text-anchor="start" transform="rotate(45.000 449.347 582.603)">2026-12-03</text>
+  <rect x="465.228" y="78.000" width="7.761" height="484.603" fill="#2563eb"/>
+  <text x="469.108" y="72.000" fill="#111827" font-family="sans-serif" font-size="14.000" text-anchor="middle">200</text>
+  <text x="469.108" y="582.603" fill="#111827" font-family="sans-serif" font-size="14.000" text-anchor="start" transform="rotate(45.000 469.108 582.603)">2026-12-04</text>
+  <rect x="484.989" y="518.989" width="7.761" height="43.614" fill="#2563eb"/>
+  <text x="488.870" y="512.989" fill="#111827" font-family="sans-serif" font-size="14.000" text-anchor="middle">18</text>
+  <text x="488.870" y="582.603" fill="#111827" font-family="sans-serif" font-size="14.000" text-anchor="start" transform="rotate(45.000 488.870 582.603)">2026-12-05</text>
+  <rect x="504.751" y="385.723" width="7.761" height="176.880" fill="#2563eb"/>
+  <text x="508.631" y="379.723" fill="#111827" font-family="sans-serif" font-size="14.000" text-anchor="middle">73</text>
+  <text x="508.631" y="582.603" fill="#111827" font-family="sans-serif" font-size="14.000" text-anchor="start" transform="rotate(45.000 508.631 582.603)">2026-12-06</text>
+  <rect x="524.512" y="293.648" width="7.761" height="268.955" fill="#2563eb"/>
+  <text x="528.393" y="287.648" fill="#111827" font-family="sans-serif" font-size="14.000" text-anchor="middle">111</text>
+  <text x="528.393" y="582.603" fill="#111827" font-family="sans-serif" font-size="14.000" text-anchor="start" transform="rotate(45.000 528.393 582.603)">2026-12-07</text>
+  <rect x="544.273" y="92.538" width="7.761" height="470.065" fill="#2563eb"/>
+  <text x="548.154" y="86.538" fill="#111827" font-family="sans-serif" font-size="14.000" text-anchor="middle">194</text>
+  <text x="548.154" y="582.603" fill="#111827" font-family="sans-serif" font-size="14.000" text-anchor="start" transform="rotate(45.000 548.154 582.603)">2026-12-08</text>
+  <rect x="564.035" y="291.225" width="7.761" height="271.378" fill="#2563eb"/>
+  <text x="567.915" y="285.225" fill="#111827" font-family="sans-serif" font-size="14.000" text-anchor="middle">112</text>
+  <text x="567.915" y="582.603" fill="#111827" font-family="sans-serif" font-size="14.000" text-anchor="start" transform="rotate(45.000 567.915 582.603)">2026-12-09</text>
+  <rect x="583.796" y="245.188" width="7.761" height="317.415" fill="#2563eb"/>
+  <text x="587.677" y="239.188" fill="#111827" font-family="sans-serif" font-size="14.000" text-anchor="middle">131</text>
+  <text x="587.677" y="582.603" fill="#111827" font-family="sans-serif" font-size="14.000" text-anchor="start" transform="rotate(45.000 587.677 582.603)">2026-12-10</text>
+  <rect x="603.557" y="218.535" width="7.761" height="344.068" fill="#2563eb"/>
+  <text x="607.438" y="212.535" fill="#111827" font-family="sans-serif" font-size="14.000" text-anchor="middle">142</text>
+  <text x="607.438" y="582.603" fill="#111827" font-family="sans-serif" font-size="14.000" text-anchor="start" transform="rotate(45.000 607.438 582.603)">2026-12-11</text>
+  <rect x="623.319" y="351.801" width="7.761" height="210.802" fill="#2563eb"/>
+  <text x="627.200" y="345.801" fill="#111827" font-family="sans-serif" font-size="14.000" text-anchor="middle">87</text>
+  <text x="627.200" y="582.603" fill="#111827" font-family="sans-serif" font-size="14.000" text-anchor="start" transform="rotate(45.000 627.200 582.603)">2026-12-12</text>
+  <rect x="643.080" y="252.457" width="7.761" height="310.146" fill="#2563eb"/>
+  <text x="646.961" y="246.457" fill="#111827" font-family="sans-serif" font-size="14.000" text-anchor="middle">128</text>
+  <text x="646.961" y="582.603" fill="#111827" font-family="sans-serif" font-size="14.000" text-anchor="start" transform="rotate(45.000 646.961 582.603)">2026-12-13</text>
+  <rect x="662.842" y="293.648" width="7.761" height="268.955" fill="#2563eb"/>
+  <text x="666.722" y="287.648" fill="#111827" font-family="sans-serif" font-size="14.000" text-anchor="middle">111</text>
+  <text x="666.722" y="582.603" fill="#111827" font-family="sans-serif" font-size="14.000" text-anchor="start" transform="rotate(45.000 666.722 582.603)">2026-12-14</text>
 </svg>

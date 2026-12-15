@@ -139,6 +139,21 @@ func TestBarChartLabelOptions(t *testing.T) {
 	}
 }
 
+func TestBarChartRotatedLabels(t *testing.T) {
+	table := NewTable("Name", "Value")
+	table.AddRow("January", 100)
+
+	style := DefaultBarChartStyle()
+	style.LabelAngle = 45
+	svg, err := table.BarChart(style)
+	if err != nil {
+		t.Fatal(err)
+	}
+	if !strings.Contains(svg, `text-anchor="start" transform="rotate(45.000`) {
+		t.Fatal("LabelAngle should rotate x-axis labels clockwise around their starts")
+	}
+}
+
 func TestSVGBackgroundColor(t *testing.T) {
 	table := NewTable("Name", "Value")
 

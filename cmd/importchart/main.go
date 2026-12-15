@@ -27,9 +27,11 @@ func main() {
 	defer outfile.Close()
 
 	style := charts.DefaultBarChartStyle()
+	style.Height = 700
 	style.Background = "#f8fafc"
 	style.Title = "Articles"
-	style.LabelInterval = 5
+	style.LabelInterval = 1
+	style.LabelAngle = 45
 
 	err = nt.WriteSVG(outfile, style)
 	if err != nil {

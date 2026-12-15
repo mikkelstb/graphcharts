@@ -152,6 +152,7 @@ type BarChartStyle struct {
 	ShowGrid      bool
 	ShowLabels    bool
 	LabelInterval int
+	LabelAngle    float64
 	MaxValue      float64
 	MinValue      float64
 }
@@ -176,6 +177,7 @@ func DefaultBarChartStyle() BarChartStyle {
 		ShowGrid:      true,
 		ShowLabels:    true,
 		LabelInterval: 1,
+		LabelAngle:    0,
 	}
 }
 
@@ -243,6 +245,26 @@ func (t *Table) WriteBarChart(w io.Writer, style BarChartStyle) error {
 	plotRight := style.Width - style.Margin
 	plotTop := style.Margin
 	plotBottom := style.Height - style.Margin
+
+	if style.ShowLabels && style.LabelAngle != 0 {
+		maxLabelLength := 0
+		for row := range t.Rows {
+			label, ok := t.Cell(row, style.LabelColumn)
+			if ok && label != nil {
+				if length := len([]rune(fmt.Sprint(label))); length > maxLabelLength {
+					maxLabelLength = length
+				}
+			}
+		}
+		if maxLabelLength > 0 {
+			radians := math.Abs(style.LabelAngle) * math.Pi / 180
+			labelWidth := float64(maxLabelLength) * style.FontSize * 0.6
+			horizontalReserve := labelWidth * math.Cos(radians)
+			verticalReserve := labelWidth*math.Sin(radians) + style.FontSize
+			plotRight -= horizontalReserve
+			plotBottom -= verticalReserve
+		}
+	}
 	plotWidth := plotRight - plotLeft
 	plotHeight := plotBottom - plotTop
 
@@ -316,8 +338,15 @@ func (t *Table) WriteBarChart(w io.Writer, style BarChartStyle) error {
 					if ok && label != nil {
 						labelText = fmt.Sprint(label)
 					}
-					fmt.Fprintf(&b, `  <text x="%.3f" y="%.3f" fill="%s" font-family="sans-serif" font-size="%.3f" text-anchor="middle">%s</text>`+"\n",
-						x+barWidth/2, plotBottom+style.FontSize+6, escapeAttribute(style.LabelText), style.FontSize, escapeText(labelText))
+					labelX := x + barWidth/2
+					labelY := plotBottom + style.FontSize + 6
+					if style.LabelAngle == 0 {
+						fmt.Fprintf(&b, `  <text x="%.3f" y="%.3f" fill="%s" font-family="sans-serif" font-size="%.3f" text-anchor="middle">%s</text>`+"\n",
+							labelX, labelY, escapeAttribute(style.LabelText), style.FontSize, escapeText(labelText))
+					} else {
+						fmt.Fprintf(&b, `  <text x="%.3f" y="%.3f" fill="%s" font-family="sans-serif" font-size="%.3f" text-anchor="start" transform="rotate(%.3f %.3f %.3f)">%s</text>`+"\n",
+							labelX, labelY, escapeAttribute(style.LabelText), style.FontSize, style.LabelAngle, labelX, labelY, escapeText(labelText))
+					}
 				}
 			}
 		}
