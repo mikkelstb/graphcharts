@@ -6,7 +6,7 @@ import (
 	"os"
 	"time"
 
-	"github.com/mikkelstb/charts"
+	charts "github.com/mikkelstb/graphcharts"
 )
 
 func main() {
