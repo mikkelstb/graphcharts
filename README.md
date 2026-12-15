@@ -16,6 +16,8 @@ an `io.Writer`.
 
 ## Bar charts
 
+![Example bar chart](cmd/importchart/test.svg)
+
 The first column is used for labels and the second column for numeric values by
 default. Configure those columns and the chart appearance with
 `BarChartStyle`.
